@@ -109,6 +109,7 @@ print_r(!empty($deconst_buyer_receipt_date));
       <div class="form-floating">
         <select class="form-select" id="form-PrintDateSent-year" name="PrintDateSent-year" aria-label="Print date sent year" required>
           <option select></option> 
+          <option value="2027" <?php if($deconst_print_sent_date[0] == '2027') {print("selected");} ?>>2027</option>
           <option value="2026" <?php if($deconst_print_sent_date[0] == '2026') {print("selected");} ?>>2026</option>  
           <option value="2025" <?php if($deconst_print_sent_date[0] == '2025') {print("selected");} ?>>2025</option>
           <option value="2024" <?php if($deconst_print_sent_date[0] == '2024') {print("selected");} ?>>2024</option>
@@ -150,7 +151,8 @@ print_r(!empty($deconst_buyer_receipt_date));
     <div class="col">
       <div class="form-floating">
         <select class="form-select" id="form-PrintDateReceipt-year" name="PrintDateReceipt-year" aria-label="Print date received year">
-          <option select></option> 
+          <option select></option>
+          <option value="2027" <?php if($deconst_print_receipt_date[0] == '2027') {print("selected");} ?>>2027</option>
           <option value="2026" <?php if($deconst_print_receipt_date[0] == '2026') {print("selected");} ?>>2026</option>  
           <option value="2025" <?php if($deconst_print_receipt_date[0] == '2025') {print("selected");} ?>>2025</option>
           <option value="2024" <?php if($deconst_print_receipt_date[0] == '2024') {print("selected");} ?>>2024</option>
@@ -243,6 +245,7 @@ print_r(!empty($deconst_buyer_receipt_date));
       <div class="form-floating">
         <select class="form-select" id="form-BuyerDatePurchase-year" name="BuyerDatePurchase-year" aria-label="Buy date purchased year">
           <option select></option> 
+          <option value="2027" <?php if($deconst_buyer_purchase_date[0] == '2027') {print("selected");} ?>>2027</option>
           <option value="2026" <?php if($deconst_buyer_purchase_date[0] == '2026') {print("selected");} ?>>2026</option>
         </select>
         <label for="form-BuyerDatePurchase-year">Buy date purchased year</label>
@@ -280,7 +283,8 @@ print_r(!empty($deconst_buyer_receipt_date));
     <div class="col">
       <div class="form-floating">
         <select class="form-select" id="form-BuyerDateReceipt-year" name="BuyerDateReceipt-year" aria-label="Buy date received year">
-          <option select></option> 
+          <option select></option>
+          <option value="2027" <?php if($deconst_buyer_receipt_date[0] == '2027') {print("selected");} ?>>2027</option>
           <option value="2026" <?php if($deconst_buyer_receipt_date[0] == '2026') {print("selected");} ?>>2026</option>
         </select>
         <label for="form-BuyerDateReceipt-year">Buy date received year</label>

@@ -70,7 +70,9 @@ require_once(__DIR__ . "/../../partials/dash-header.php");
     <div class="col">
       <div class="form-floating">
         <select class="form-select" id="form-PrintDateSent-year" name="PrintDateSent-year" aria-label="Print date sent year" required>
-          <option value="2025" select>2025</option>
+          <option value="2027" select>2027</option>
+          <option value="2026">2026</option>
+          <option value="2025">2025</option>
           <option value="2024">2024</option>
           <option value="2023">2023</option>
           <option value="2022">2022</option>
@@ -111,6 +113,8 @@ require_once(__DIR__ . "/../../partials/dash-header.php");
       <div class="form-floating">
         <select class="form-select" id="form-PrintDateReceipt-year" name="PrintDateReceipt-year" aria-label="Print date received year">
           <option select></option>
+          <option value="2027">2027</option>
+          <option value="2026">2026</option>
           <option value="2025">2025</option>
           <option value="2024">2024</option>
           <option value="2023">2023</option>
@@ -199,7 +203,8 @@ require_once(__DIR__ . "/../../partials/dash-header.php");
       <div class="form-floating">
         <select class="form-select" id="form-BuyerDatePurchase-year" name="BuyerDatePurchase-year" aria-label="Buy date purchased year">
           <option select></option>
-          <option value="2025">2025</option>
+          <option value="2027">2027</option>
+          <option value="2026">2026</option>
         </select>
         <label for="form-BuyerDatePurchase-year">Buy date purchased year</label>
       </div>
@@ -237,7 +242,8 @@ require_once(__DIR__ . "/../../partials/dash-header.php");
       <div class="form-floating">
         <select class="form-select" id="form-BuyerDateReceipt-year" name="BuyerDateReceipt-year" aria-label="Buy date received year">
           <option select></option>
-          <option value="2025">2025</option>
+          <option value="2027">2027</option>
+          <option value="2026">2026</option>
         </select>
         <label for="form-BuyerDateReceipt-year">Buy date received year</label>
       </div>
