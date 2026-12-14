@@ -52,7 +52,7 @@ require_once(__DIR__ . "/../../partials/dash-header.php");
 
 <div class="row">
   <div class="col-md-4 col-sm-12">
-    <a href="/go/piece/stage.php?id=<?php print((int)$piece['Id']); ?>">
+    <a href="/go/piece/view.php?id=<?php print((int)$piece['Id']); ?>">
       <img class="piece" src="<?php print($env['img_store_url'] . h($piece['Thumbnail'])); ?>.jpg" width="100%" height="auto" />
     </a>
     <a href="<?php print($env['img_store_url'] . h($piece['Thumbnail'])); ?>.jpg">

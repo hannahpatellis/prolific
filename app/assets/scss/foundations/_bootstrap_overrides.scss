@@ -2,6 +2,13 @@ span.input-group-text {
     background-color: $white;
 }
 
+.rounded-pill {
+    background: url("../img/foil.jpg")!important;
+    background-position: center center!important;
+    background-size: cover!important;
+    color: black!important;
+}
+
 .tooltip {
     --bs-tooltip-bg: #{$white};
     --bs-tooltip-color: #{$black};

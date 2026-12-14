@@ -87,8 +87,10 @@
       </div>
     </nav>
 
-    <div id="main">
-      <?php if($page_title != "Stage") { ?><div id="main-stage"><?php } ?>
+    <?php if(!isset($omit_main) || !$omit_main) { ?>
+      <div id="main">
+        <?php if($page_title != "Stage") { ?><div id="main-stage"><?php } ?>
+    <?php } ?>
 
 
 

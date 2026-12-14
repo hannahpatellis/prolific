@@ -14,6 +14,9 @@ h1 {
 p {
   color: $white;
 }
+em {
+  font-style: italic;
+}
 small {
   color: $white;
 }
@@ -64,6 +67,43 @@ div#main {
 div#main-stage {
   width: 90vw;
   padding: 10px 10px 10px 10px;
+}
+
+div.p-btn-group {
+  width: 100%;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+a.btn-w-icn {
+  font-size: 1rem;
+  margin-right: 10px;
+}
+a.btn-w-icn:last-child {
+  margin-right: 0;
+}
+a.btn-w-icn svg {
+  width: 22px;
+  height: auto;
+  margin-bottom: 0.15rem;
+}
+a.btn-w-icn .btn-icn-primary {
+  fill: $primary;
+}
+a.btn-w-icn .btn-icn-warning {
+  fill: $warning;
+}
+a.btn-w-icn:hover .btn-icn-warning {
+  fill: black;
+}
+a.btn-w-icn .btn-icn-success {
+  fill: $success;
+}
+a.btn-w-icn:hover .btn-icn-success {
+  fill: $white;
 }
 
 @media (max-width: 821px) {
