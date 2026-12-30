@@ -12129,7 +12129,23 @@ a.btn-w-icn:hover .btn-icn-success {
   }
 }
 span.input-group-text {
-  background-color: #beb5ad;
+  background-color: black;
+}
+
+.form-control, .form-select {
+  background: black;
+  border-color: #beb5ad;
+  color: #beb5ad;
+}
+
+.form-control:focus, .form-select:focus {
+  background: black;
+  border-color: #005286;
+  color: #beb5ad;
+}
+
+.form-floating > label {
+  color: #beb5ad;
 }
 
 .rounded-pill {
@@ -13265,12 +13281,21 @@ th.gridjs-th:last-child {
 }
 
 .editor-preview {
-  background-color: #121212;
+  background-color: black;
   color: #beb5ad;
 }
 
 .CodeMirror {
-  background-color: #beb5ad;
+  background-color: black;
+  color: #beb5ad;
+}
+
+.editor-toolbar {
+  background-color: black !important;
+}
+
+.editor-toolbar a {
+  color: #005286 !important;
 }
 
 nav {
@@ -13677,6 +13702,8 @@ div#piece-stage img.piece {
 aside#piece-details {
   padding-top: 50px;
   overflow: scroll;
+  padding-left: 10px;
+  padding-right: 10px;
   border-left: 2px solid rgba(52, 52, 52, 0.2509803922);
 }
 aside#piece-details p.value-header {

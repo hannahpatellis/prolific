@@ -1,5 +1,19 @@
 span.input-group-text {
-    background-color: $white;
+    background-color: black;
+}
+
+.form-control, .form-select {
+    background: black;
+    border-color: $white;
+    color: $white;
+}
+.form-control:focus, .form-select:focus {
+    background: black;
+    border-color: $primary;
+    color: $white;
+}
+.form-floating > label {
+    color: $white;
 }
 
 .rounded-pill {

@@ -1,7 +1,14 @@
 .editor-preview {
-  background-color: #121212;
+  background-color: black;
   color: $white;
 }
 .CodeMirror {
-  background-color: $white;
+  background-color: black;
+  color: $white;
+}
+.editor-toolbar {
+  background-color: black!important;
+}
+.editor-toolbar a {
+  color: $primary!important;
 }
